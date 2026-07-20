@@ -1,171 +1,210 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shravani Music Classes</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shravani Music Classes</title>
 
-    <style>
-        *{
-            margin:0;
-            padding:0;
-            box-sizing:border-box;
-        }
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
 
-        body{
-            font-family:Arial, Helvetica, sans-serif;
-            background:#f4f4f4;
-            color:#333;
-            line-height:1.6;
-        }
+html{
+    scroll-behavior:smooth;
+}
 
-        header{
-            background:#7b1fa2;
-            color:white;
-            padding:25px;
-            text-align:center;
-        }
+body{
+    background:#f8f9fa;
+    color:#333;
+}
 
-        header h1{
-            font-size:40px;
-        }
+header{
+    background:linear-gradient(135deg,#6a11cb,#2575fc);
+    color:white;
+    padding:20px;
+    text-align:center;
+}
 
-        nav{
-            background:#4a148c;
-            padding:15px;
-            text-align:center;
-        }
+header h1{
+    font-size:42px;
+}
 
-        nav a{
-            color:white;
-            text-decoration:none;
-            margin:0 20px;
-            font-weight:bold;
-            font-size:18px;
-        }
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
 
-        nav a:hover{
-            color:#ffd54f;
-        }
+nav{
+    background:#222;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
 
-        .hero{
-            background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
-            url("https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=1400&q=80");
-            background-size:cover;
-            background-position:center;
-            color:white;
-            text-align:center;
-            padding:120px 20px;
-        }
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    transition:.3s;
+}
 
-        .hero h2{
-            font-size:48px;
-            margin-bottom:20px;
-        }
+nav a:hover{
+    background:#ff9800;
+}
 
-        .hero p{
-            font-size:22px;
-        }
+.hero{
+    height:85vh;
+    background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=1400&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
 
-        .button{
-            display:inline-block;
-            margin-top:30px;
-            padding:14px 30px;
-            background:#ff9800;
-            color:white;
-            text-decoration:none;
-            border-radius:8px;
-            font-size:18px;
-        }
+.hero h2{
+    font-size:50px;
+    margin-bottom:20px;
+}
 
-        .button:hover{
-            background:#f57c00;
-        }
+.hero p{
+    font-size:22px;
+    margin-bottom:25px;
+}
 
-        section{
-            max-width:1000px;
-            margin:auto;
-            padding:60px 20px;
-        }
+.btn{
+    background:#ff9800;
+    color:white;
+    padding:14px 30px;
+    border-radius:8px;
+    text-decoration:none;
+    font-size:18px;
+}
 
-        .card{
-            background:white;
-            padding:30px;
-            border-radius:10px;
-            margin-bottom:30px;
-            box-shadow:0 5px 12px rgba(0,0,0,.12);
-        }
+.btn:hover{
+    background:#ff6f00;
+}
 
-        h2{
-            color:#7b1fa2;
-            margin-bottom:20px;
-        }
+section{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    padding:70px 20px;
+}
 
-        ul{
-            margin-left:25px;
-        }
+h2{
+    text-align:center;
+    color:#2575fc;
+    margin-bottom:30px;
+}
 
-        li{
-            margin:10px 0;
-            font-size:18px;
-        }
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
 
-        footer{
-            background:#4a148c;
-            color:white;
-            text-align:center;
-            padding:20px;
-            margin-top:30px;
-        }
-    </style>
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    margin:15px 0;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:10px;
+    height:220px;
+    object-fit:cover;
+}
+
+.contact{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.contact p{
+    font-size:18px;
+    margin:12px 0;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
 </head>
 
 <body>
 
 <header>
-    <h1>🎵 Shravani Music Classes 🎵</h1>
-    <p>Learn • Practice • Perform</p>
+<h1>🎵 Shravani Music Classes 🎵</h1>
+<p>Where Music Meets Passion</p>
 </header>
 
 <nav>
-    <a href="#about">About</a>
-    <a href="#courses">Courses</a>
-    <a href="#contact">Contact</a>
+<a href="#about">About</a>
+<a href="#courses">Courses</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
 </nav>
 
-<div class="hero">
-    <h2>Welcome to Shravani Music Classes</h2>
-    <p>Discover your musical journey with experienced teachers.</p>
-
-    <a class="button" href="#contact">Enroll Today</a>
+<section class="hero">
+<div>
+<h2>Welcome to Shravani Music Classes</h2>
+<p>Learn Singing, Harmonium, Keyboard, Tabla & Classical Music from experienced teachers.</p>
+<a href="#contact" class="btn">Join Today</a>
 </div>
+</section>
 
 <section id="about">
-
-<div class="card">
-
 <h2>About Us</h2>
 
-<p>
-Shravani Music Classes provides quality music education for children,
-students, and adults. We believe every student has musical talent,
-and our mission is to nurture it through enjoyable and professional training.
-</p>
+<div class="cards">
 
+<div class="card">
+<h3>🎶 Quality Training</h3>
+<p>Professional music education for beginners and advanced students.</p>
 </div>
 
 <div class="card">
+<h3>🎤 Expert Teachers</h3>
+<p>Friendly guidance with practical and theory lessons.</p>
+</div>
 
-<h2>Why Choose Us?</h2>
-
-<ul>
-<li>🎼 Experienced Music Teachers</li>
-<li>🎹 Practical & Theory Classes</li>
-<li>🎤 Individual Attention</li>
-<li>🏆 Stage Performance Opportunities</li>
-<li>🎵 Friendly Learning Environment</li>
-<li>📜 Certificate Courses</li>
-</ul>
+<div class="card">
+<h3>🏆 Perform on Stage</h3>
+<p>Students get opportunities to perform in cultural events.</p>
+</div>
 
 </div>
 
@@ -173,19 +212,49 @@ and our mission is to nurture it through enjoyable and professional training.
 
 <section id="courses">
 
-<div class="card">
-
 <h2>Courses Offered</h2>
 
-<ul>
-<li>🎤 Vocal Music</li>
-<li>🎹 Keyboard</li>
-<li>🎼 Harmonium</li>
-<li>🥁 Tabla</li>
-<li>🎶 Classical Music</li>
-<li>🙏 Bhajans & Devotional Songs</li>
-<li>🎵 Music Theory</li>
-</ul>
+<div class="cards">
+
+<div class="card">
+<h3>🎤 Vocal Music</h3>
+</div>
+
+<div class="card">
+<h3>🎹 Keyboard</h3>
+</div>
+
+<div class="card">
+<h3>🎼 Harmonium</h3>
+</div>
+
+<div class="card">
+<h3>🥁 Tabla</h3>
+</div>
+
+<div class="card">
+<h3>🎵 Classical Music</h3>
+</div>
+
+<div class="card">
+<h3>🙏 Bhajans</h3>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2>Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76?auto=format&fit=crop&w=600&q=80">
+
+<img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=600&q=80">
+
+<img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=80">
 
 </div>
 
@@ -193,28 +262,28 @@ and our mission is to nurture it through enjoyable and professional training.
 
 <section id="contact">
 
-<div class="card">
-
 <h2>Contact Us</h2>
 
-<p><strong>🏫 Shravani Music Classes</strong></p>
+<div class="contact">
+
+<p>🏫 <strong>Shravani Music Classes</strong></p>
 
 <p>📍 Your Address Here</p>
 
-<p>📞 +91-XXXXXXXXXX</p>
+<p>📞 +91-9876543210</p>
 
-<p>📧 your-email@example.com</p>
+<p>📧 shravanimusicclasses@gmail.com</p>
 
-<p>🕒 Monday to Saturday</p>
-
-<p>⏰ 5:00 PM – 8:00 PM</p>
+<p>🕒 Monday – Saturday | 5:00 PM – 8:00 PM</p>
 
 </div>
 
 </section>
 
 <footer>
-    <p>© 2026 Shravani Music Classes | All Rights Reserved</p>
+
+<p>© 2026 Shravani Music Classes | Designed with ❤️</p>
+
 </footer>
 
 </body>
